@@ -1,16 +1,29 @@
-## Hi there 👋
+# 👋 Hi, I'm Hüseyin Taha Adanur! 
+### 🎓 Computer Engineering Student | 🎮 Aspiring Game Developer
 
-<!--
-**HesToriAn61/HesToriAn61** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 🚀 About Me
+- 🏫 **University:** Computer Engineering student at Atatürk University.
+- 💻 **Focus:** Currently mastering **C# and SQL Server** through an intensive bootcamp.
+- 🎯 **Goal:** Developing high-quality mobile games using **Unity** and establishing my own studio: **Adanur Games**.
+- ⚽ **Personal:** Big fan of **Trabzonspor**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ My Tech Stack
+- **Languages:** C#, SQL, C++.
+- **Tools:** Visual Studio, SQL Server Management Studio (SSMS), Unity.
+- **Version Control:** Git & GitHub.
+
+---
+
+### 📈 Current Project
+- 🏗️ **C# Education Camp:** Building a robust backend foundation with database-driven applications.
+
+---
+
+📫 **How to reach me:**
+- LinkedIn: https://www.linkedin.com/in/hüseyin-taha-adanur-b4755b365/
+- Email: tahaadanur61@gmail.com
+
